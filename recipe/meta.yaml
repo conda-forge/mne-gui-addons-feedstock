@@ -12,7 +12,7 @@ source:
 build:
   noarch: python
   script: {{ PYTHON }} -m pip install . -vv
-  number: 2
+  number: 3
 
 requirements:
   host:
@@ -27,7 +27,7 @@ requirements:
     - qtpy
     - pyvista
     - pyvistaqt
-    - vtk
+    - vtk-base
     - matplotlib-base
     - mne-base
     - nibabel
